@@ -55,7 +55,7 @@ problemas reales de **inclusión social y computación cognitiva**, integrando:
 | # | Proyecto | Descripción | Integrantes | Carpeta | Video |
 |---|---------|-------------|-------------|---------|-------|
 | 12 | **AuraBot** | Monitoreo Ergonómico | Barroso García Braulio · Sandoval Cuevas Pedro · Taboada Ramírez Salvador | [📁](semestres/ago-dic-2026/equipo-12-aurabot) | — |
-| 13 | **BikeSafe** | Bici estacionamiento inteligente | Sandoval Cabrera Oscar · Talamantes Santiago Diego | [📁](semestres/ago-dic-2026/equipo-13-bikesafe) | — |
+| 13 | **BikeSafe** | Alarma para bicicletas | Sandoval Cabrera Oscar · Talamantes Santiago Diego | [📁](semestres/ago-dic-2026/equipo-13-bikesafe) | [BikeSafe](https://github.com/Sand027/bikesafe) |
 | 14 | **EcoClasifica** | Basurero inteligente | Tiquet Andrade Ariel · Torres Rodríguez Franco | [📁](semestres/ago-dic-2026/equipo-14-ecoclasifica) | — |
 | 15 | **ElfFactory** | Villa navideña | Espinoza Ramírez Luis · Ramírez Bravo Fátima · Rodríguez Pérez Eduardo | [📁](semestres/ago-dic-2026/equipo-15-elffactory) | — |
 | 16 | **MARC5** | Manipulador 5 ejes | Hernández Hernández José Manuel · Sepúlveda Becerra Frida · Silva Sánchez Enrique | [📁](semestres/ago-dic-2026/equipo-16-marc5) | — |
